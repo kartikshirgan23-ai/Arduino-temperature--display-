@@ -1,0 +1,62 @@
+📘 📌 Description
+
+This project reads temperature and humidity using a DHT11 sensor and displays the values on a 16×2 LCD.
+It updates every 1 second.
+
+⭐ Features:
+
+Shows temperature in °C
+
+Shows humidity in %
+
+LCD automatically refreshes
+
+Good starter project for IoT, weather stations, home projects
+
+
+
+---
+
+🧩 Components Needed
+
+Arduino Uno / Nano
+
+DHT11 Sensor
+
+16×2 LCD Display
+
+Potentiometer (10k) for LCD contrast
+
+Jumper wires
+
+
+
+---
+
+🔌 Circuit Connections
+
+LCD (16×2) → Arduino
+
+LCD Pin	Arduino Pin
+
+RS	12
+EN	11
+D4	5
+D5	4
+D6	3
+D7	2
+VSS	GND
+VDD	5V
+V0	Middle pin of potentiometer
+A (LED+)	5V
+K (LED-)	GND
+
+
+DHT11 → Arduino
+
+DHT11 Pin	Arduino Pin
+
+VCC	5V
+GND	GND
+DATA	7
+🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
